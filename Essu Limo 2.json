@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Essu Limo Chauffeur",
+    "slug": "essu-limo-chauffeur",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "com.essulimo.chauffeur",
+      "buildNumber": "1",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Essu Limo shares your location with dispatch and your passenger during an active trip and uses it for navigation.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
